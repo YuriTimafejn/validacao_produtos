@@ -1,0 +1,16 @@
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environments
+.env
+/venv/*
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+data.xlsx
+data_com_produto.xlsx
